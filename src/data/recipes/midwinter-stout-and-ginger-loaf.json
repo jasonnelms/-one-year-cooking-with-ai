@@ -1,0 +1,123 @@
+{
+  "slug": "midwinter-stout-and-ginger-loaf",
+  "title": "Hearthwick’s Midwinter Stout & Ginger Loaf",
+  "summary": "A sweet, warmly spiced quick bread with equal parts stout and Reed’s Extra Ginger Beer, chewy crystallized ginger, and a buttery brown-sugar crust.",
+  "publishedDate": "2026-12-05",
+  "status": "awaiting-verdict",
+  "servings": 12,
+  "prepMinutes": 15,
+  "cookMinutes": 65,
+  "tags": [
+    "baking",
+    "quick bread",
+    "ginger",
+    "holiday",
+    "beer bread"
+  ],
+  "sourceNote": "An AI-developed holiday gift loaf. Makes one 9 × 5-inch loaf, about 10–12 slices. This specific half-stout, half-ginger-beer variation has not been test-baked; make one loaf before scaling up. Inspired by Domestic Fits’ Gingerbread Ale Beer Bread and King Arthur Baking’s Classic Beer Bread. Allow about two hours of rack cooling before slicing.",
+  "ingredients": [
+    {
+      "quantity": 360,
+      "unit": "g",
+      "item": "all-purpose flour",
+      "note": "3 cups, spooned into the cup and leveled"
+    },
+    {
+      "quantity": 90,
+      "unit": "g",
+      "item": "dark brown sugar",
+      "note": "packed; a scant ½ cup; for the batter"
+    },
+    {
+      "quantity": 1,
+      "unit": "tbsp",
+      "item": "baking powder"
+    },
+    {
+      "quantity": 0.5,
+      "unit": "tsp",
+      "item": "fine salt"
+    },
+    {
+      "quantity": 2,
+      "unit": "tsp",
+      "item": "ground ginger"
+    },
+    {
+      "quantity": 1,
+      "unit": "tsp",
+      "item": "ground cinnamon"
+    },
+    {
+      "quantity": 0.25,
+      "unit": "tsp",
+      "item": "ground nutmeg"
+    },
+    {
+      "quantity": 60,
+      "unit": "g",
+      "item": "crystallized ginger",
+      "note": "about ⅓ cup, finely diced into roughly ⅛-inch pieces; choose soft, pliable pieces"
+    },
+    {
+      "quantity": 0.75,
+      "unit": "cup",
+      "item": "plain stout",
+      "note": "6 US fl oz, about 177 mL; at room temperature"
+    },
+    {
+      "quantity": 0.75,
+      "unit": "cup",
+      "item": "regular Reed’s Extra Ginger Beer",
+      "note": "sugar-sweetened; 6 US fl oz, about 177 mL; at room temperature"
+    },
+    {
+      "quantity": 4,
+      "unit": "tbsp",
+      "item": "unsalted butter",
+      "note": "57 g, melted and cooled slightly; 3 tablespoons for the batter and 1 tablespoon for the topping, plus a little extra for greasing"
+    },
+    {
+      "quantity": 1,
+      "unit": "tbsp",
+      "item": "brown sugar",
+      "note": "for the topping, additional to the 90 g in the batter"
+    }
+  ],
+  "steps": [
+    {
+      "text": "Heat the oven to 350°F / 175°C with a rack in the middle. Grease a 9 × 5-inch loaf pan and line it with a parchment sling extending over the long sides."
+    },
+    {
+      "text": "Melt 4 tablespoons (57 g) unsalted butter and let it cool slightly. Finely dice 60 g (about ⅓ cup) crystallized ginger into roughly ⅛-inch pieces."
+    },
+    {
+      "text": "Whisk together 360 g (3 cups) all-purpose flour, 90 g packed dark brown sugar (a scant ½ cup), 1 tablespoon baking powder, ½ teaspoon fine salt, 2 teaspoons ground ginger, 1 teaspoon cinnamon, and ¼ teaspoon nutmeg. Break up any sugar lumps, then stir in the 60 g diced crystallized ginger."
+    },
+    {
+      "text": "Pour in ¾ cup (6 fl oz) stout, ¾ cup (6 fl oz) regular, sugar-sweetened Reed’s Extra Ginger Beer, and 3 tablespoons of the melted butter. Fold with a sturdy spatula just until the flour is moistened. The batter should be thick and sticky; a few lumps are fine. Reserve the remaining 1 tablespoon butter for the topping."
+    },
+    {
+      "text": "Scrape the batter into the prepared 9 × 5-inch pan and gently level it. Tuck prominently exposed ginger pieces into the batter. Drizzle with the remaining 1 tablespoon melted butter and sprinkle with 1 tablespoon brown sugar."
+    },
+    {
+      "text": "Bake on the middle rack at 350°F / 175°C for 50 minutes, then check the center. Expected total baking time is about 50–65 minutes, depending on the pan and oven.",
+      "timerMinutes": 50
+    },
+    {
+      "text": "Insert a skewer deeply into the center, avoiding a ginger piece. It should come out clean or with a few moist crumbs, without wet batter. If needed, continue baking at 350°F in 5-minute increments and check again. Loosely cover the top with foil if it browns before the center finishes.",
+      "timerMinutes": 5
+    },
+    {
+      "text": "Let the baked loaf cool in its pan for 15 minutes.",
+      "timerMinutes": 15
+    },
+    {
+      "text": "Lift the loaf onto a rack and allow roughly 2 hours to cool completely. Once fully cold, cut into about 10–12 slices with a serrated knife.",
+      "timerMinutes": 120
+    },
+    {
+      "text": "For gifts, bake the day before, cool completely, and store the whole loaf airtight overnight. Slice and wrap in food-grade butcher paper on party day. Keep the finished parcels in an airtight container until giving them away. Prepare ingredient labels using the actual packages; note wheat/gluten, milk, stout, and ginger beer."
+    }
+  ]
+}
